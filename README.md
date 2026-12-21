@@ -20,7 +20,7 @@ A JavaScript program that assigns a letter grade based on a score from 0 to 100.
 | Score | Expected Grade | Actual Printed Output |
 |---:|:---:|---|
 | 0 | F | You failed. / not passed / Grade: F |
-| 50 | E | You passed! / not passed / Grade: E |
+| 50 | E | You failed. / not passed / Grade: E |
 | 51 | D | You passed! / passed / Grade: D |
 | 91 | A | Excellent work! / passed / Grade: A |
 | 100 | A | Excellent work! / passed / Grade: A |
