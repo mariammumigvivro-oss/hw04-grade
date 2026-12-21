@@ -38,7 +38,7 @@ switch (grade) {
     break;
 
   case "E":
-    console.log("You passed!");
+    console.log("You failed.");
     break;
 
   case "F":
